@@ -8,6 +8,7 @@ __all__ = [
     "AINPPPBLATAMDataset",
     "AINPPPBLATAMEnsoDataset",
     "AINPPPBLATAMSeasonDataset",
+    "AINPPPBLATAMOniDataset",
     "NowcastingDataset",
 ]
     
