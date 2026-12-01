@@ -7,6 +7,7 @@ NowcastingDataset = AINPPPBLATAMDataset
 __all__ = [
     "AINPPPBLATAMDataset",
     "AINPPPBLATAMEnsoDataset",
+    "AINPPPBLATAMSeasonDataset",
     "NowcastingDataset",
 ]
     
