@@ -9,8 +9,7 @@
 input_channels: 4
 
 dataset:
-  # Python class to instantiate
-  _target_: ainpp_pb_latam.datasets.gsmap_enso.AINPPPBLATAMBalancedEnsoDataset
+  _target_: ainpp_pb_latam.datasets.gsmap_oni.AINPPPBLATAMBalancedEnsoDataset
 
   # Path to the Zarr store and ENSO CSV
   zarr_path: "/home/iasmin/Documentos/AINPP/AINPP-PB-LATAM-SAMPLE.zarr"
